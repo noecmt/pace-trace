@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# uv / virtualenv
+.venv/
+venv/
+.uv/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Real athlete activity files — never commit personal data.
+# Only anonymised fixtures under tests/fixtures/ are tracked.
+*.fit
+*.gpx
+*.tcx
+!tests/fixtures/*.fit
+!tests/fixtures/*.gpx
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Docs internals
+/docs/internals/

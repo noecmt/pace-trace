@@ -1,0 +1,2 @@
+# Real anonymised sample.fit / sample.gpx go here (Sprint 1).
+# Tracked despite the root .gitignore *.fit/*.gpx rules via the tests/fixtures/ exception.
